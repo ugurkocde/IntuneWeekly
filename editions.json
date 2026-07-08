@@ -1,5 +1,127 @@
 [
   {
+    "date": "2026-07-07",
+    "edition_no": 11,
+    "date_range": "June 30 - July 6, 2026",
+    "headline": "KB5095189 breaks Autopilot ESP, ESR moves to Intune, and Intune Suite features finally land in E3/E5.",
+    "pdf_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/intune-weekly.pdf",
+    "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/linkedin-article.md",
+    "radar_items": [
+      {
+        "title": "KB5095189 Breaks Autopilot ESP \u2014 Block Immediately",
+        "why": "This confirmed bug causes a forced restart during OOBE that interrupts Win32 app installs and produces enrollment error 0x87d1041c on pre-provisioned 24H2 devices \u2014 block the update via an update ring until Microsoft issues a fix.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1umb0dq/oobe_update_kb5095189_leads_to_enrollment_error/"
+      },
+      {
+        "title": "ESR Management Removed from Entra Portal as of July 1",
+        "why": "Enterprise State Roaming configuration is no longer manageable from the Entra portal and must now be handled via Windows Backup for Organizations policies in Intune \u2014 any admin still relying on the old portal has already lost management access.",
+        "source_label": "Microsoft - Release Health",
+        "url": "https://learn.microsoft.com/en-us/windows/configuration/windows-backup/catalog-esr?pivots=windows-11"
+      },
+      {
+        "title": "Intune Suite Now Included in M365 E3/E5 \u2014 Activation Rolling Slowly",
+        "why": "Advanced capabilities including EPM, Remote Help, Cloud PKI, and Advanced Analytics activated July 1, but many eligible tenants report features still showing as trial/purchase after days or weeks \u2014 audit your tenant now and open a support ticket if features haven't appeared.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1ullejy/intune_suite_features/"
+      },
+      {
+        "title": "Windows 11 26H2 Flips Settings Backup On by Default",
+        "why": "If your org has left the Windows settings backup policy unconfigured, 26H2 will silently enable it on eligible devices \u2014 audit your policy stance before the update reaches your fleet.",
+        "source_label": "Microsoft - Release Health",
+        "url": "https://aka.ms/NewResilienceBaseline"
+      },
+      {
+        "title": "June CU KB5060829 Breaking Print for Work \u2014 Rollback Is Non-Trivial",
+        "why": "Intune's built-in quality update rollback only removes the most recent CU, so targeted rollback of KB5060829 requires a custom wusa.exe uninstall script packaged as a Win32 app \u2014 plan this before mixed patch levels compound the problem.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1umba95/intune_roll_back_june_kb5060829_p4w_issue_for/"
+      }
+    ],
+    "timeline_items": [
+      {
+        "date": "2026-07-24",
+        "precision": "day",
+        "title": "Plan for Change: Intune moving to support iOS/iPadOS 18 and higher later this year",
+        "url": "https://mc.merill.net/message/MC1403401",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-07-31",
+        "precision": "day",
+        "title": "Plan for Change: Configure Microsoft 365 Apps policy settings in the Microsoft 365 Apps admin center",
+        "url": "https://mc.merill.net/message/MC1330892",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-01",
+        "precision": "month",
+        "title": "Intune Suite - Unattended Remote Help for Windows - Remote Sign-in",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=499154",
+        "label": "In development",
+        "source": "Roadmap"
+      },
+      {
+        "date": "2026-08-17",
+        "precision": "day",
+        "title": "Upcoming change: Microsoft 365 Apps SAEC and MEC will unify",
+        "url": "https://mc.merill.net/message/MC1274325",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-24",
+        "precision": "day",
+        "title": "Plan for Change: Update to Intune Data Warehouse infrastructure",
+        "url": "https://mc.merill.net/message/MC1188216",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-27",
+        "precision": "day",
+        "title": "Change to taskbar pinning behavior for M365 Copilot and companion apps",
+        "url": "https://mc.merill.net/message/MC1418558",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-30",
+        "precision": "day",
+        "title": "Microsoft Defender XDR: Retirement of in-app OS update notifications in Defender for Endpoint (iOS)",
+        "url": "https://mc.merill.net/message/MC1381122",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-31",
+        "precision": "day",
+        "title": "Reminder: \"Require approved client app\" control in Microsoft Entra Conditional Access will be retired in June 2026",
+        "url": "https://mc.merill.net/message/MC1220751",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-09-01",
+        "precision": "day",
+        "title": "2026 Microsoft 365 Packaging Update",
+        "url": "https://mc.merill.net/message/MC1304290",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-10-24",
+        "precision": "day",
+        "title": "Plan for Change: Intune moving to support macOS 15 and higher later this year",
+        "url": "https://mc.merill.net/message/MC1403402",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      }
+    ]
+  },
+  {
     "date": "2026-06-30",
     "edition_no": 10,
     "date_range": "June 23 - 29, 2026",

@@ -6,13 +6,79 @@
     <atom:link href="https://ugurkocde.github.io/IntuneWeekly/rss.xml" rel="self" type="application/rss+xml" />
     <description>A weekly briefing for Microsoft Intune admins. What is landing in your tenant soon, what is on the horizon, what shipped, and what the community is hitting in the field.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 30 Jun 2026 15:33:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 08 Jul 2026 07:57:56 +0000</lastBuildDate>
+    <item>
+      <title>Edition 11 - June 30 - July 6, 2026</title>
+      <link>https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/</link>
+      <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/</guid>
+      <pubDate>Tue, 07 Jul 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[KB5095189 breaks Autopilot ESP, ESR moves to Intune, and Intune Suite features finally land in E3/E5.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/intune-weekly.pdf" type="application/pdf" length="709338" />
+      <content:encoded><![CDATA[<p>KB5095189 breaks Autopilot ESP, ESR moves to Intune, and Intune Suite features finally land in E3/E5.</p>
+<p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/intune-weekly.pdf">Download the full PDF →</a></strong></p>
+<p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
+<hr />
+<h2>Community shoutout</h2>
+<p><strong>Jason Bergner</strong> - <em>SilentInstall HQ App</em>
+The go-to reference for silent install switches and detection logic now has a dedicated web app at app.silentinstallhq.com, making it even faster to look up install parameters while packaging Win32 apps. Nearly two decades of packaging knowledge, freely shared with the community. <a href="https://app.silentinstallhq.com/">Read more</a></p>
+<h2>On the radar this week</h2>
+<ul>
+<li><strong><a href="https://www.reddit.com/r/Intune/comments/1umb0dq/oobe_update_kb5095189_leads_to_enrollment_error/">KB5095189 Breaks Autopilot ESP - Block Immediately</a></strong> <em>(Reddit)</em> - This confirmed bug causes a forced restart during OOBE that interrupts Win32 app installs and produces enrollment error 0x87d1041c on pre-provisioned 24H2 devices - block the update via an update ring until Microsoft issues a fix.</li>
+<li><strong><a href="https://learn.microsoft.com/en-us/windows/configuration/windows-backup/catalog-esr?pivots=windows-11">ESR Management Removed from Entra Portal as of July 1</a></strong> <em>(Microsoft - Release Health)</em> - Enterprise State Roaming configuration is no longer manageable from the Entra portal and must now be handled via Windows Backup for Organizations policies in Intune - any admin still relying on the old portal has already lost management access.</li>
+<li><strong><a href="https://www.reddit.com/r/Intune/comments/1ullejy/intune_suite_features/">Intune Suite Now Included in M365 E3/E5 - Activation Rolling Slowly</a></strong> <em>(Reddit)</em> - Advanced capabilities including EPM, Remote Help, Cloud PKI, and Advanced Analytics activated July 1, but many eligible tenants report features still showing as trial/purchase after days or weeks - audit your tenant now and open a support ticket if features haven't appeared.</li>
+<li><strong><a href="https://aka.ms/NewResilienceBaseline">Windows 11 26H2 Flips Settings Backup On by Default</a></strong> <em>(Microsoft - Release Health)</em> - If your org has left the Windows settings backup policy unconfigured, 26H2 will silently enable it on eligible devices - audit your policy stance before the update reaches your fleet.</li>
+<li><strong><a href="https://www.reddit.com/r/Intune/comments/1umba95/intune_roll_back_june_kb5060829_p4w_issue_for/">June CU KB5060829 Breaking Print for Work - Rollback Is Non-Trivial</a></strong> <em>(Reddit)</em> - Intune's built-in quality update rollback only removes the most recent CU, so targeted rollback of KB5060829 requires a custom wusa.exe uninstall script packaged as a Win32 app - plan this before mixed patch levels compound the problem.</li>
+</ul>
+<hr />
+<h2>In this edition</h2>
+<p><strong>Landing in your tenant soon</strong></p>
+<ul>
+<li><a href="https://aka.ms/NewResilienceBaseline">Windows Settings Backup Default-On Arrives with Windows 11 26H2</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows/configuration/start/policy-settings?tabs=start&amp;pivots=windows-11">New Start Menu Policies Now Rolling Out to Organizations</a></li>
+</ul>
+<p><strong>On the horizon</strong></p>
+<ul>
+<li><a href="https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-news-you-can-use-june-2026/ba-p/4532288">Windows 11 26H2 Available for Early Validation via Insider Program</a></li>
+</ul>
+<p><strong>Action required</strong></p>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/windows/configuration/windows-backup/catalog-esr?pivots=windows-11">ESR Management Has Moved Out of Entra Portal - Action Required Now</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1umb0dq/oobe_update_kb5095189_leads_to_enrollment_error/">OOBE Update KB5095189 Forcing Mid-Flight Restart, Breaking Autopilot ESP</a></li>
+</ul>
+<p><strong>What shipped</strong></p>
+<ul>
+<li><a href="https://techcommunity.microsoft.com/t5/microsoft-intune-blog/advanced-microsoft-intune-capabilities-now-available-in/ba-p/4529335">Advanced Intune Suite Capabilities Now Included in Microsoft 365 E3 and E5</a></li>
+<li><a href="https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-june/ba-p/4491983">Enterprise App Management Auto-Updates Reach General Availability in Intune 2606</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1uknte1/streamlining_macos_security_automatically_enable_autofill_after_platform_sso_registration/">Platform SSO AutoFill Script Closes the Last Passwordless Gap on macOS</a></li>
+<li><a href="https://techcommunity.microsoft.com/t5/intune-customer-success/migrating-frontline-mobile-devices-identity-considerations-for/ba-p/4532671">Frontline Mobile Device Migration Guidance: Identity Considerations Published</a></li>
+</ul>
+<p><strong>From the field</strong></p>
+<ul>
+<li><a href="https://www.reddit.com/r/Intune/comments/1ullejy/intune_suite_features/">Intune Suite Features Not Yet Appearing in Some Tenants After July 1 Activation</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1umba95/intune_roll_back_june_kb5060829_p4w_issue_for/">KB5060829 June CU Breaking P4W - Admins Seeking Targeted Rollback via Intune</a></li>
+<li><a href="https://www.reddit.com/r/sysadmin/comments/1ujihy0/errors_with_pin_login_and_windows_hello_for/">Windows Hello for Business PIN Failures on Hybrid Joined Devices Running 24H2</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1umgh4q/is_modifying_the_windows_hosts_file_via_intune_remediation_powershell_script_still_supported/">Hosts File Modification via Intune Remediation Failing with Access Denied</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1une9t7/auto_update_chrome_via_intune/">Chrome Auto-Update via Intune Not Installing Without an Active User Session</a></li>
+<li><a href="https://www.reddit.com/r/sysadmin/comments/1uk10r5/best_way_to_let_intune_users_request_admin_rights/">EPM Elevation Rules Must Be Pre-Configured - Support Approval Flow Is the JIT Option</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1ukwkqg/silentinstall_hq_app/">SilentInstall HQ Launches Dedicated App for Silent Install Parameter Lookups</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1uk39u1/adobe_creative_cloud_acrobat_install_and_updates/">Adobe Acrobat Updates via PatchMyPC Triggering Repeated Failed Repair Installs</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1up5kcm/intune_eam_autoupdates_are_now_ga/">EAM Auto-Updates: Required-Only Scope and Catalog Coverage Are Real Caveats</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1ukc2bs/wsus_transition_to_wufb_managed_by_intune_how_to/">WSUS-to-WUfB Migration: Preventing Devices from Becoming Unmanaged During Transition</a></li>
+<li><a href="https://techcommunity.microsoft.com/t5/microsoft-intune/automatically-sync-sharepoint-document-libraries-on-macos/m-p/4534130#M23569">macOS OneDrive SharePoint Library Auto-Sync Lacks a Native Intune Policy</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1um2l89/autopilot_timing_out_during_device_esp/">Autopilot ESP Timing Out on Apps Reporting Status Code 0 - LOB App Culprit</a></li>
+<li><a href="https://www.reddit.com/r/Intune/comments/1up7piv/bought_a_used_laptop_that_still_has_windows_autopilot/">Purchased Used Laptop Locked to Previous Company's Autopilot - BYPASSNRO Guidance</a></li>
+</ul>
+<hr />
+<p>For the full story on every item, <strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/intune-weekly.pdf">download the PDF</a></strong>. The PDF includes the radar, the upcoming-changes timeline, and the full body of each section.</p>
+<p>Never miss an edition - <strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">subscribe to Intune Weekly on LinkedIn</a></strong>.</p>]]></content:encoded>
+    </item>
     <item>
       <title>Edition 10 - June 23 - 29, 2026</title>
       <link>https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-30/</link>
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-30/</guid>
       <pubDate>Tue, 30 Jun 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[MAA breaks automation, BitLocker hits HP devices, and Intune Suite lands in E3/E5 tenants.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-30/intune-weekly.pdf" type="application/pdf" length="781433" />
       <content:encoded><![CDATA[<p>MAA breaks automation, BitLocker hits HP devices, and Intune Suite lands in E3/E5 tenants.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-30/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -95,6 +161,7 @@ A PowerShell GUI tool that scans the Windows Registry for MSI-installed applicat
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-23/</guid>
       <pubDate>Tue, 23 Jun 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[Intune Suite rolls into E3/E5, IME breaks WDAC, and Win32 app delivery goes HTTPS-only.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-23/intune-weekly.pdf" type="application/pdf" length="761726" />
       <content:encoded><![CDATA[<p>Intune Suite rolls into E3/E5, IME breaks WDAC, and Win32 app delivery goes HTTPS-only.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-23/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -173,6 +240,7 @@ A PowerShell tool that automatically updates operating-system-based compliance p
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-16/</guid>
       <pubDate>Tue, 16 Jun 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[Kerberos RC4 deadline looms, KB5094126 breaks HP devices, and Intune Devices blade goes dark.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-16/intune-weekly.pdf" type="application/pdf" length="757577" />
       <content:encoded><![CDATA[<p>Kerberos RC4 deadline looms, KB5094126 breaks HP devices, and Intune Devices blade goes dark.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-16/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -252,6 +320,7 @@ A free, zero-install log viewer for ConfigMgr, SCCM, and Intune. Open massive cl
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-09/</guid>
       <pubDate>Tue, 09 Jun 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[WUfB driver bypass, ASR silent disables, and Scripts reliability meltdown dominate a turbulent week.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-09/intune-weekly.pdf" type="application/pdf" length="703774" />
       <content:encoded><![CDATA[<p>WUfB driver bypass, ASR silent disables, and Scripts reliability meltdown dominate a turbulent week.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-09/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -307,6 +376,7 @@ A lightweight web-based tool that generates macOS PPPC (.mobileconfig) profiles 
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-02/</guid>
       <pubDate>Tue, 02 Jun 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[Service outages hit Autopatch & Proactive Remediation; critical defaults let users wipe corporate devices.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-02/intune-weekly.pdf" type="application/pdf" length="687783" />
       <content:encoded><![CDATA[<p>Service outages hit Autopatch &amp; Proactive Remediation; critical defaults let users wipe corporate devices.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-02/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -372,6 +442,7 @@ A lightweight web-based tool that generates macOS PPPC (.mobileconfig) profiles 
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-26/</guid>
       <pubDate>Tue, 26 May 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[BitLocker loops return, passkeys bypassed by AiTM, and scripts reporting still broken.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-26/intune-weekly.pdf" type="application/pdf" length="683050" />
       <content:encoded><![CDATA[<p>BitLocker loops return, passkeys bypassed by AiTM, and scripts reporting still broken.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-26/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -431,6 +502,7 @@ A diff/compare tool for Intune configurations that lets admins spot drift betwee
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-19/</guid>
       <pubDate>Tue, 19 May 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[YellowKey BitLocker bypass, Hotpatch silently enabled, and Secure Boot certs expiring June 2026.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-19/intune-weekly.pdf" type="application/pdf" length="715261" />
       <content:encoded><![CDATA[<p>YellowKey BitLocker bypass, Hotpatch silently enabled, and Secure Boot certs expiring June 2026.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-19/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -493,6 +565,7 @@ A Windows-based screen-mirroring receiver built for Intune admins who need consi
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-12/</guid>
       <pubDate>Tue, 12 May 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[Tunnel servers stuck, BYOD blocked from Cloud PC, and Power BI connector retiring now.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-12/intune-weekly.pdf" type="application/pdf" length="725712" />
       <content:encoded><![CDATA[<p>Tunnel servers stuck, BYOD blocked from Cloud PC, and Power BI connector retiring now.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-12/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -565,6 +638,7 @@ A PowerShell WPF desktop app that automates the full lifecycle of OEM driver and
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-05/</guid>
       <pubDate>Tue, 05 May 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[Hotpatch on by default, Secure Boot deadline looms, and Autopilot stalls hit production.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-05/intune-weekly.pdf" type="application/pdf" length="689290" />
       <content:encoded><![CDATA[<p>Hotpatch on by default, Secure Boot deadline looms, and Autopilot stalls hit production.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-05/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
@@ -618,6 +692,7 @@ Built intunesettings.app, a faster way to browse the Intune Settings Catalog wit
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-04-28/</guid>
       <pubDate>Tue, 28 Apr 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[Samsung Knox wipe-block locks devices permanently; Autopatch report shows zero devices for weeks.]]></description>
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-04-28/intune-weekly.pdf" type="application/pdf" length="683835" />
       <content:encoded><![CDATA[<p>Samsung Knox wipe-block locks devices permanently; Autopatch report shows zero devices for weeks.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-04-28/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
