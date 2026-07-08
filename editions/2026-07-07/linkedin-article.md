@@ -9,11 +9,6 @@ KB5095189 breaks Autopilot ESP, ESR moves to Intune, and Intune Suite features f
 
 ---
 
-## Community shoutout
-
-**Jason Bergner** - _SilentInstall HQ App_
-The go-to reference for silent install switches and detection logic now has a dedicated web app at app.silentinstallhq.com, making it even faster to look up install parameters while packaging Win32 apps. Nearly two decades of packaging knowledge, freely shared with the community. [Read more](https://app.silentinstallhq.com/)
-
 ## On the radar this week
 
 - **[KB5095189 Breaks Autopilot ESP - Block Immediately](https://www.reddit.com/r/Intune/comments/1umb0dq/oobe_update_kb5095189_leads_to_enrollment_error/)** _(Reddit)_ - This confirmed bug causes a forced restart during OOBE that interrupts Win32 app installs and produces enrollment error 0x87d1041c on pre-provisioned 24H2 devices - block the update via an update ring until Microsoft issues a fix.
