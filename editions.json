@@ -8,14 +8,14 @@
     "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-14/linkedin-article.md",
     "radar_items": [
       {
-        "title": "Scoped RBAC Permissions Going GA \u2014 Run Assessment Report First",
+        "title": "Scoped RBAC Permissions Going GA - Run Assessment Report First",
         "why": "This will become the default for all tenants and can silently break existing delegated admin access; run the Permissions Assessment Report under Tenant administration > Roles > Settings before it lands.",
         "source_label": "Microsoft - In Development",
         "url": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/in-development"
       },
       {
         "title": "Android Fully Managed Devices Lose Corporate Status After AD Password Change",
-        "why": "Conditional Access begins blocking Outlook and Teams on affected devices within one to three days of an AD password change, with no confirmed fix or Microsoft acknowledgment yet \u2014 assess your exposure now.",
+        "why": "Conditional Access begins blocking Outlook and Teams on affected devices within one to three days of an AD password change, with no confirmed fix or Microsoft acknowledgment yet - assess your exposure now.",
         "source_label": "Reddit",
         "url": "https://techcommunity.microsoft.com/t5/microsoft-intune/android-fully-managed-devices-treated-as-personal-after-ad/m-p/4536270#M23591"
       },
@@ -130,32 +130,32 @@
     "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-07/linkedin-article.md",
     "radar_items": [
       {
-        "title": "KB5095189 Breaks Autopilot ESP \u2014 Block Immediately",
-        "why": "This confirmed bug causes a forced restart during OOBE that interrupts Win32 app installs and produces enrollment error 0x87d1041c on pre-provisioned 24H2 devices \u2014 block the update via an update ring until Microsoft issues a fix.",
+        "title": "KB5095189 Breaks Autopilot ESP - Block Immediately",
+        "why": "This confirmed bug causes a forced restart during OOBE that interrupts Win32 app installs and produces enrollment error 0x87d1041c on pre-provisioned 24H2 devices - block the update via an update ring until Microsoft issues a fix.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1umb0dq/oobe_update_kb5095189_leads_to_enrollment_error/"
       },
       {
         "title": "ESR Management Removed from Entra Portal as of July 1",
-        "why": "Enterprise State Roaming configuration is no longer manageable from the Entra portal and must now be handled via Windows Backup for Organizations policies in Intune \u2014 any admin still relying on the old portal has already lost management access.",
+        "why": "Enterprise State Roaming configuration is no longer manageable from the Entra portal and must now be handled via Windows Backup for Organizations policies in Intune - any admin still relying on the old portal has already lost management access.",
         "source_label": "Microsoft - Release Health",
         "url": "https://learn.microsoft.com/en-us/windows/configuration/windows-backup/catalog-esr?pivots=windows-11"
       },
       {
-        "title": "Intune Suite Now Included in M365 E3/E5 \u2014 Activation Rolling Slowly",
-        "why": "Advanced capabilities including EPM, Remote Help, Cloud PKI, and Advanced Analytics activated July 1, but many eligible tenants report features still showing as trial/purchase after days or weeks \u2014 audit your tenant now and open a support ticket if features haven't appeared.",
+        "title": "Intune Suite Now Included in M365 E3/E5 - Activation Rolling Slowly",
+        "why": "Advanced capabilities including EPM, Remote Help, Cloud PKI, and Advanced Analytics activated July 1, but many eligible tenants report features still showing as trial/purchase after days or weeks - audit your tenant now and open a support ticket if features haven't appeared.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1ullejy/intune_suite_features/"
       },
       {
         "title": "Windows 11 26H2 Flips Settings Backup On by Default",
-        "why": "If your org has left the Windows settings backup policy unconfigured, 26H2 will silently enable it on eligible devices \u2014 audit your policy stance before the update reaches your fleet.",
+        "why": "If your org has left the Windows settings backup policy unconfigured, 26H2 will silently enable it on eligible devices - audit your policy stance before the update reaches your fleet.",
         "source_label": "Microsoft - Release Health",
         "url": "https://aka.ms/NewResilienceBaseline"
       },
       {
-        "title": "June CU KB5060829 Breaking Print for Work \u2014 Rollback Is Non-Trivial",
-        "why": "Intune's built-in quality update rollback only removes the most recent CU, so targeted rollback of KB5060829 requires a custom wusa.exe uninstall script packaged as a Win32 app \u2014 plan this before mixed patch levels compound the problem.",
+        "title": "June CU KB5060829 Breaking Print for Work - Rollback Is Non-Trivial",
+        "why": "Intune's built-in quality update rollback only removes the most recent CU, so targeted rollback of KB5060829 requires a custom wusa.exe uninstall script packaged as a Win32 app - plan this before mixed patch levels compound the problem.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1umba95/intune_roll_back_june_kb5060829_p4w_issue_for/"
       }
@@ -253,31 +253,31 @@
     "radar_items": [
       {
         "title": "Multi Admin Approval Breaking Graph API Automation",
-        "why": "Any service principal or runbook making Intune or Entra Graph write calls will fail with an approval error this week unless you explicitly exclude the app registration \u2014 audit and fix before production breaks.",
+        "why": "Any service principal or runbook making Intune or Entra Graph write calls will fail with an approval error this week unless you explicitly exclude the app registration - audit and fix before production breaks.",
         "source_label": "Blog - Intune",
         "url": "https://patchmypc.com/blog/intune-multi-admin-approval-the-x-msft-approval-justification-error/"
       },
       {
         "title": "BitLocker Recovery Loops on HP EliteDesk After KB5094126",
-        "why": "The June Secure Boot certificate update is forcing BitLocker recovery prompts on HP EliteDesk 800 G6 devices \u2014 hold broad patch deployment and prioritise BIOS 2.26 updates on affected models now.",
+        "why": "The June Secure Boot certificate update is forcing BitLocker recovery prompts on HP EliteDesk 800 G6 devices - hold broad patch deployment and prioritise BIOS 2.26 updates on affected models now.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1uelb1x/bitlocker_prompt_issue_post_june_2026_monthly/"
       },
       {
-        "title": "Intune Suite Live in E3/E5 Tenants \u2014 Remote Help July 1",
+        "title": "Intune Suite Live in E3/E5 Tenants - Remote Help July 1",
         "why": "Intune Suite capabilities including Remote Help are already activating in some tenants ahead of the July 1 cutover, so admins should configure and communicate the change to help desk teams this week.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1uf9zpz/intune_suite_is_live_in_our_tenant_go_check_yours/"
       },
       {
-        "title": "Legacy Apple MDM Update Policies Retiring \u2014 Migrate to DDM",
-        "why": "Legacy MDM software update workloads will be removed from the Intune UI when macOS/iOS 27 ships, and the beta cycle is open now \u2014 waiting until GA will leave you without update control.",
+        "title": "Legacy Apple MDM Update Policies Retiring - Migrate to DDM",
+        "why": "Legacy MDM software update workloads will be removed from the Intune UI when macOS/iOS 27 ships, and the beta cycle is open now - waiting until GA will leave you without update control.",
         "source_label": "Blog - Customer Success",
         "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/microsoft-intune-and-apple-platform-updates-what-to-expect-after/ba-p/4531058"
       },
       {
         "title": "New Wipe UI Causing Accidental Single Wipes",
-        "why": "The redesigned device page's radio-button wipe flow has already caused multiple admins to issue Single Wipe (enrollment preserved) when intending a full wipe \u2014 brief your team before anyone runs a wipe command this week.",
+        "why": "The redesigned device page's radio-button wipe flow has already caused multiple admins to issue Single Wipe (enrollment preserved) when intending a full wipe - brief your team before anyone runs a wipe command this week.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1ugdtbj/wipe_command_in_new_intune_ui/"
       }
@@ -374,26 +374,26 @@
     "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-06-23/linkedin-article.md",
     "radar_items": [
       {
-        "title": "IME Update Blocked by WDAC \u2014 Autopilot Enrollment Failures",
-        "why": "A new runtime DLL in IME versions 1.99.101.0\u20131.101.103.0 is not covered by existing WDAC policies, actively breaking Autopilot provisioning across affected tenants with no official fix yet.",
+        "title": "IME Update Blocked by WDAC - Autopilot Enrollment Failures",
+        "why": "A new runtime DLL in IME versions 1.99.101.0-1.101.103.0 is not covered by existing WDAC policies, actively breaking Autopilot provisioning across affected tenants with no official fix yet.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1u7ymim/psa_new_update_to_ime_is_bieng_blocked_by_wdac/"
       },
       {
-        "title": "Win32 App Delivery HTTPS-Only \u2014 MCC Nodes Must Be Updated",
+        "title": "Win32 App Delivery HTTPS-Only - MCC Nodes Must Be Updated",
         "why": "As of June 16, unupdated Microsoft Connected Cache nodes silently fall back to direct internet download for all Win32 apps, negating bandwidth savings until nodes are patched.",
         "source_label": "Microsoft - Learn",
         "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/how-to-enable-https-support-for-microsoft-connected-cache-for/ba-p/4496173"
       },
       {
         "title": "Advanced Intune Suite Features Rolling into M365 E3/E5 July 1",
-        "why": "EPM, Remote Help, Cloud PKI, and EAM begin lighting up for eligible EMS E3/ME3/ME5 tenants now, but rollout is uneven \u2014 admins should validate which features are live and which are still blocked before July 1.",
+        "why": "EPM, Remote Help, Cloud PKI, and EAM begin lighting up for eligible EMS E3/ME3/ME5 tenants now, but rollout is uneven - admins should validate which features are live and which are still blocked before July 1.",
         "source_label": "Microsoft - Message Center",
         "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/microsoft-365-adds-advanced-microsoft-intune-solutions-at-scale/ba-p/4474272"
       },
       {
         "title": "M365 Apps Policy Config Removed from Intune Admin Center in June 2606",
-        "why": "The June 2606 service release removes the M365 Apps policy page from the Intune admin center entirely, redirecting to the Apps admin center \u2014 admins must migrate workflows and bookmarks before the release lands.",
+        "why": "The June 2606 service release removes the M365 Apps policy page from the Intune admin center entirely, redirecting to the Apps admin center - admins must migrate workflows and bookmarks before the release lands.",
         "source_label": "Microsoft - Message Center",
         "url": "https://mc.merill.net/message/MC1330892"
       },
@@ -481,31 +481,31 @@
     "radar_items": [
       {
         "title": "Kerberos RC4 Enforcement: 30-Day Remediation Deadline",
-        "why": "July 2026 Windows security updates permanently remove Audit mode \u2014 any remaining RC4 dependencies will cause authentication failures the moment the update applies.",
+        "why": "July 2026 Windows security updates permanently remove Audit mode - any remaining RC4 dependencies will cause authentication failures the moment the update applies.",
         "source_label": "Microsoft - Release Health",
         "url": "https://support.microsoft.com/topic/1ebcda33-720a-4da8-93c1-b0496e1910dc"
       },
       {
         "title": "KB5094126 Causing BSODs and Boot Failures on HP Devices",
-        "why": "The June 2026 cumulative update is actively breaking HP ProBook/EliteBook fleets with boot failures, BitLocker recovery prompts, and EFI partition issues \u2014 admins should pause update rings for HP devices now.",
+        "why": "The June 2026 cumulative update is actively breaking HP ProBook/EliteBook fleets with boot failures, BitLocker recovery prompts, and EFI partition issues - admins should pause update rings for HP devices now.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1u5er12/updatenightmare/"
       },
       {
         "title": "Intune Devices Blade Outage Across Multiple Regions",
-        "why": "The Devices blade was confirmed unavailable on 16 June across UK, Austria, Netherlands, and Brazil \u2014 admins should monitor Service Health for an incident ID and verify console access is restored.",
+        "why": "The Devices blade was confirmed unavailable on 16 June across UK, Austria, Netherlands, and Brazil - admins should monitor Service Health for an incident ID and verify console access is restored.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1u7anmf/intune_devices_blade_down_uk/"
       },
       {
-        "title": "Microsoft Tunnel v20260129.1 Stuck \u2014 Remediation Script Out",
+        "title": "Microsoft Tunnel v20260129.1 Stuck - Remediation Script Out",
         "why": "Servers on this version are stalling mid-upgrade and need Microsoft's mstunnel-patch-2602 script or a full reinstall to restore tunnel functionality.",
         "source_label": "Blog - Customer Success",
         "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/known-issue-upgrading-microsoft-tunnel-version-20260129-1/ba-p/4517935"
       },
       {
         "title": "Controlled Configuration for Defender Antivirus (Preview)",
-        "why": "This upcoming feature will override Group Policy, ConfigMgr, and local changes to Defender settings \u2014 co-managed environments need to review governance implications before it lands.",
+        "why": "This upcoming feature will override Group Policy, ConfigMgr, and local changes to Defender settings - co-managed environments need to review governance implications before it lands.",
         "source_label": "Microsoft - In Development",
         "url": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/in-development"
       }
@@ -693,24 +693,24 @@
     "radar_items": [
       {
         "title": "Default Intune Settings Allow Users to Wipe Corporate Devices",
-        "why": "Any enrolled user can unenroll and wipe their own corporate device via Company Portal by default \u2014 admins should hide remove/reset options in Tenant > Customization immediately.",
+        "why": "Any enrolled user can unenroll and wipe their own corporate device via Company Portal by default - admins should hide remove/reset options in Tenant > Customization immediately.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1tr2pg3/any_user_can_unenroll_their_device/"
       },
       {
-        "title": "Autopatch Groups & Reporting Inaccessible \u2014 Multi-Region Outage",
+        "title": "Autopatch Groups & Reporting Inaccessible - Multi-Region Outage",
         "why": "Admins in UK, Europe, and US lost access to Autopatch groups and update reports; validate configurations are intact now that access appears restored.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1tr2ol2/autopatch_group_errors/"
       },
       {
         "title": "Proactive Remediation Reporting Delayed Up to 7 Days",
-        "why": "A confirmed service degradation means absence of remediation data should not be treated as success \u2014 do not make compliance or patching decisions based on reporting until resolved.",
+        "why": "A confirmed service degradation means absence of remediation data should not be treated as success - do not make compliance or patching decisions based on reporting until resolved.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1tr3724/i_knew_it_service_degredation_reported_for/"
       },
       {
-        "title": "mysignins.microsoft.com Down \u2014 New User MFA Registration Blocked",
+        "title": "mysignins.microsoft.com Down - New User MFA Registration Blocked",
         "why": "New users cannot register Microsoft Authenticator via the self-service portal; workaround is to manually add authentication methods in the Entra admin center.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1ttlmmk/mysigninsmicrosoftcom/"
@@ -799,19 +799,19 @@
     "radar_items": [
       {
         "title": "BitLocker Recovery Loop After May KB5089549",
-        "why": "Windows 11 devices are looping on the BitLocker recovery screen after every reboot post-patch \u2014 HP has a firmware workaround but admins need to act before wider deployment.",
+        "why": "Windows 11 devices are looping on the BitLocker recovery screen after every reboot post-patch - HP has a firmware workaround but admins need to act before wider deployment.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1tik9fl/bitlocker_issues_with_kb5089549/"
       },
       {
         "title": "Passkeys Not Blocking AiTM Session Token Theft",
-        "why": "Confirmed compromises show phishing-resistant MFA alone doesn't stop session hijacking \u2014 admins should add token protection and Continuous Access Evaluation policies now.",
+        "why": "Confirmed compromises show phishing-resistant MFA alone doesn't stop session hijacking - admins should add token protection and Continuous Access Evaluation policies now.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/sysadmin/comments/1tklvyg/intuneazure_passkeys_now_compromised_in_addition/"
       },
       {
         "title": "Remediation Script Reporting Still Stale Post-Outage",
-        "why": "Console results are still showing May 16\u201317 timestamps days after recovery, so any compliance or operational decisions based on console data are unreliable until Microsoft closes the investigation.",
+        "why": "Console results are still showing May 16-17 timestamps days after recovery, so any compliance or operational decisions based on console data are unreliable until Microsoft closes the investigation.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1tkm0t4/monitoring_and_remediation_script_results_not/"
       },
@@ -823,7 +823,7 @@
       },
       {
         "title": "Remote Help & Advanced Analytics Rolling Into M365 Suites",
-        "why": "Starting mid-June, these premium add-on features begin landing automatically in M365/EMS SKUs \u2014 admins should review licensing now to avoid surprise capacity or configuration gaps.",
+        "why": "Starting mid-June, these premium add-on features begin landing automatically in M365/EMS SKUs - admins should review licensing now to avoid surprise capacity or configuration gaps.",
         "source_label": "Microsoft - Message Center",
         "url": "https://mc.merill.net/message/MC1304290"
       }
@@ -912,7 +912,7 @@
     "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-19/linkedin-article.md",
     "radar_items": [
       {
-        "title": "YellowKey BitLocker Bypass \u2014 No Official Patch Yet",
+        "title": "YellowKey BitLocker Bypass - No Official Patch Yet",
         "why": "Admins managing standalone Windows devices must evaluate disabling WinRE immediately as the only confirmed mitigation until Microsoft issues a fix; Entra-joined devices appear protected but should be verified.",
         "source_label": "Microsoft - Learn",
         "url": "https://www.reddit.com/r/sysadmin/comments/1tgr205/yellowkey_mitigation/"
@@ -925,12 +925,12 @@
       },
       {
         "title": "Intune Admin Center 'Access Denied' Outage on May 18",
-        "why": "Multiple admins lost access to the Intune admin center despite holding valid admin roles, and the Azure status page incorrectly showed all healthy \u2014 admins should know to open a support ticket rather than rely on the status page during future incidents.",
+        "why": "Multiple admins lost access to the Intune admin center despite holding valid admin roles, and the Azure status page incorrectly showed all healthy - admins should know to open a support ticket rather than rely on the status page during future incidents.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1tgr0kv/anyone_else_getting_access_denied_in_intune/"
       },
       {
-        "title": "Secure Boot Certificates Expiring June 2026 \u2014 Rollout Planning Urgent",
+        "title": "Secure Boot Certificates Expiring June 2026 - Rollout Planning Urgent",
         "why": "With expiry less than 13 months away and hotpatch now delaying certificate delivery to quarterly CU cycles, admins should use the updated Autopatch Secure Boot Status report now to identify unready devices and sequence rollouts.",
         "source_label": "Microsoft - Release Health",
         "url": "https://techcommunity.microsoft.com/event/windowsevents/ask-microsoft-anything-secure-boot---may-2026/4513524"
@@ -1026,13 +1026,13 @@
     "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-12/linkedin-article.md",
     "radar_items": [
       {
-        "title": "Tunnel servers on v20260129.1 stuck \u2014 reinstall required",
+        "title": "Tunnel servers on v20260129.1 stuck - reinstall required",
         "why": "Servers on the early-March Tunnel release are not functioning correctly and Microsoft has published a remediation script; admins must act now or deploy version 20260330.1 or later.",
         "source_label": "Blog - Customer Success",
         "url": "https://techcommunity.microsoft.com/t5/intune-customer-success/known-issue-upgrading-microsoft-tunnel-version-20260129-1/ba-p/4517935"
       },
       {
-        "title": "Power BI Intune beta connector retiring \u2014 no grace period",
+        "title": "Power BI Intune beta connector retiring - no grace period",
         "why": "The two-week retirement window is already rolling out and once complete all data access stops, so any reports built before November 2025 must be migrated to connector v2 or OData Feed immediately.",
         "source_label": "Microsoft - In Development",
         "url": "https://learn.microsoft.com/en-us/intune/intune-service/fundamentals/in-development"
@@ -1140,32 +1140,32 @@
     "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-05-05/linkedin-article.md",
     "radar_items": [
       {
-        "title": "Secure Boot Certs Expire June 2026 \u2014 Remediate Now",
-        "why": "Unremediated devices will silently stop receiving boot manager updates and may trigger BitLocker recovery prompts \u2014 the June deadline leaves little runway for large inventories.",
+        "title": "Secure Boot Certs Expire June 2026 - Remediate Now",
+        "why": "Unremediated devices will silently stop receiving boot manager updates and may trigger BitLocker recovery prompts - the June deadline leaves little runway for large inventories.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1syunmi/secureboot_certificate_updates_realitycheck/"
       },
       {
-        "title": "Hotpatch Flipped On Tenant-Wide \u2014 May Is First Affected Month",
-        "why": "Microsoft silently enabled Hotpatch for all tenants in April, meaning newly enrolled devices will receive hotpatch instead of a full CU starting in May \u2014 admins must configure exclusion groups now for any devices that should not receive hotpatches.",
+        "title": "Hotpatch Flipped On Tenant-Wide - May Is First Affected Month",
+        "why": "Microsoft silently enabled Hotpatch for all tenants in April, meaning newly enrolled devices will receive hotpatch instead of a full CU starting in May - admins must configure exclusion groups now for any devices that should not receive hotpatches.",
         "source_label": "Microsoft - Message Center",
         "url": "https://techcommunity.microsoft.com/blog/Windows-ITPro-blog/securing-devices-faster-with-hotpatch-updates-on-by-default/4500066/replies/4516455"
       },
       {
         "title": "Autopilot Pre-Provisioning Stalling at App Install Phase",
-        "why": "Multiple admins are hitting this in production today with no config changes on their end, and the only unblock requires a force-reboot \u2014 active issue to watch before scheduling any provisioning runs this week.",
+        "why": "Multiple admins are hitting this in production today with no config changes on their end, and the only unblock requires a force-reboot - active issue to watch before scheduling any provisioning runs this week.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1t3saxx/autopilot_pre_provisioning_stuck_at_app_installs/"
       },
       {
         "title": "Conditional Access Filter Now Hitting Windows Server RDP Sessions",
-        "why": "A backend CA evaluation change is causing policies that should exclude company-owned devices to incorrectly apply to Windows Server 2025 RDP sessions, forcing unexpected 8-hour reauthentication \u2014 admins with device-filter CA policies should audit scope immediately.",
+        "why": "A backend CA evaluation change is causing policies that should exclude company-owned devices to incorrectly apply to Windows Server 2025 RDP sessions, forcing unexpected 8-hour reauthentication - admins with device-filter CA policies should audit scope immediately.",
         "source_label": "Blog - Discussions",
         "url": "https://techcommunity.microsoft.com/t5/microsoft-intune/policy-applied-allthough-it-shouldn-t/m-p/4516937#M23417"
       },
       {
         "title": "April 2026 Non-Security Preview: Dynamic App Removal + Secure Boot Side-Effect",
-        "why": "This update delivers the new dynamic MSIX/APPX removal capability but also carries the KB5082052 Secure Boot cert prompt side-effect \u2014 admins should read the known issue before pushing to pilot rings.",
+        "why": "This update delivers the new dynamic MSIX/APPX removal capability but also carries the KB5082052 Secure Boot cert prompt side-effect - admins should read the known issue before pushing to pilot rings.",
         "source_label": "Microsoft - Release Health",
         "url": "https://support.microsoft.com/help/5083631"
       }
@@ -1255,19 +1255,19 @@
     "radar_items": [
       {
         "title": "Samsung Knox OEMConfig wipe-block bricks devices permanently",
-        "why": "Deploying a KSP profile that blocks device reset enforces at firmware level with no recovery path \u2014 do not push to production without a validated recovery procedure.",
+        "why": "Deploying a KSP profile that blocks device reset enforces at firmware level with no recovery path - do not push to production without a validated recovery procedure.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1svibhk/warning_with_fully_managed_samsung_devices_and/"
       },
       {
         "title": "Autopatch 'Managed for quality updates' report showing zero devices",
-        "why": "The report has been broken for weeks across multiple tenants, silently undermining compliance reporting \u2014 raise a support case now if affected.",
+        "why": "The report has been broken for weeks across multiple tenants, silently undermining compliance reporting - raise a support case now if affected.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1sso3r4/is_the_autopatch_management_status_report_just/"
       },
       {
         "title": "Microsoft Defender now assesses Secure Boot 2023 certificate readiness fleet-wide",
-        "why": "New Defender capability auto-categorizes devices as exposed, compliant, or not applicable with remediation guidance attached \u2014 useful directly against the 'Under observation' pain admins are reporting.",
+        "why": "New Defender capability auto-categorizes devices as exposed, compliant, or not applicable with remediation guidance attached - useful directly against the 'Under observation' pain admins are reporting.",
         "source_label": "Microsoft - Release Health",
         "url": "https://aka.ms/secureboot-mde"
       },
