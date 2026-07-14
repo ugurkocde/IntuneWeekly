@@ -6,14 +6,14 @@
     <atom:link href="https://ugurkocde.github.io/IntuneWeekly/rss.xml" rel="self" type="application/rss+xml" />
     <description>A weekly briefing for Microsoft Intune admins. What is landing in your tenant soon, what is on the horizon, what shipped, and what the community is hitting in the field.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 14 Jul 2026 16:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 14 Jul 2026 16:22:26 +0000</lastBuildDate>
     <item>
       <title>Edition 12 - July 7 - 13, 2026</title>
       <link>https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-14/</link>
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-14/</guid>
       <pubDate>Tue, 14 Jul 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[RBAC scoped permissions go GA, community tools explode, and Android CA bug bites fully managed devices.]]></description>
-      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-14/intune-weekly.pdf" type="application/pdf" length="693286" />
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-14/intune-weekly.pdf" type="application/pdf" length="684791" />
       <content:encoded><![CDATA[<p>RBAC scoped permissions go GA, community tools explode, and Android CA bug bites fully managed devices.</p>
 <p><strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-14/intune-weekly.pdf">Download the full PDF →</a></strong></p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
