@@ -1,7 +1,7 @@
 # Intune Weekly - Edition 13
 _Covering July 14 - 20, 2026_
 
-Patch Tuesday critical CVEs, IME sync fixes, EPM logon popups, and BitLocker Dell woes.
+Patch Tuesday critical CVEs, IME sync fixes, and EPM logon popups dominate this week.
 
 **[Subscribe on LinkedIn →](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048)** to get the next edition every Tuesday
 
@@ -9,16 +9,16 @@ Patch Tuesday critical CVEs, IME sync fixes, EPM logon popups, and BitLocker Del
 
 ## Community shoutout
 
-**[Maxime Guillemin](https://www.linkedin.com/in/maxime-guillemin-526618161/)** _(u/MaximeCloudFlow)_ - _win32-toolkit_
+**[Maxime Guillemin](https://www.linkedin.com/in/maxime-guillemin-526618161/)** _(u/MaximeCloudFlow)_: _win32-toolkit_
 A full packaging and testing suite for Intune Win32 apps, wrapped in a PowerShell module with a text UI. It packages apps straight from the winget catalog, handles custom and manual installers, scaffolds PSAppDeployToolkit v4 so you stop copy-pasting folder structures, tests installs in Windows Sandbox or a Hyper-V backend before Intune ever sees them, and uploads the finished package to Intune via the Graph API. [Read more](https://win32toolkit.com/)
 
 ## On the radar this week
 
-- **[July Patch Tuesday: Three Critical Windows CVEs](https://msrc.microsoft.com/update-guide)** _(Microsoft - MSRC)_ - AD DS RCE and MSMQ RCE are high-value lateral movement targets-confirm the July CU is flowing through your Expedite or ring-0 policies now.
-- **[EPM Spurious CMD/PowerShell Popups at Logon](https://techcommunity.microsoft.com/t5/microsoft-intune/microsoft-epm-random-cmd-powershell-openconsole-popups/m-p/4538823#M23617)** _(Blog - Discussions)_ - If you're piloting Endpoint Privilege Management, this confirmed logon-time behavior will surface user complaints-scope your elevation rules before broad rollout.
-- **[BitLocker Recovery Prompts on ~10% of Dell Desktops](https://www.reddit.com/r/Intune/comments/1uwa02r/anyone_else_deal_with_constant_bitlocker_issues/)** _(Reddit)_ - Post-update and post-power-event BitLocker prompts are hitting Autopilot Dell fleets-audit BIOS versions and confirm recovery keys are escrowed before next Patch Tuesday.
-- **[Autopilot 60-Min App Delay Fixed in IME 1.103.101.0](https://www.reddit.com/r/Intune/comments/1uz1xki/autopilot_and_the_60_minute_wait_on_the_required/)** _(Reddit)_ - This widely-felt Autopilot pain point is now resolved-verify newly enrolled devices are on the new IME version and retire any workaround scripts or new-hire guidance.
-- **[AutoAcceptSsoPermission Policy Ships in July CU](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/now-available-admin-control-for-sso-prompts-in-windows/ba-p/4534613)** _(Blog - Windows IT Pro)_ - The July KB5101650 CU adds a registry policy to silently accept the SSO consent prompt-validate Settings Catalog deployment now ahead of your next Autopilot wave.
+- **[July Patch Tuesday: Three Critical Windows 10 CVEs](https://msrc.microsoft.com/update-guide)** _(Microsoft - MSRC)_: Two remote code execution vulnerabilities in AD DS and MSMQ make this a high-urgency patch cycle for any environment with domain controllers or MSMQ-enabled servers reachable from managed endpoints.
+- **[Admin SSO Prompt Policy Ships in July Security Update](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/now-available-admin-control-for-sso-prompts-in-windows/ba-p/4534613)** _(Blog - Windows IT Pro)_: The new AutoAcceptSsoPermission policy eliminates the disruptive consent dialog during Autopilot provisioning, and the fix is available now in the July CU for 24H2 and 25H2 devices.
+- **[IME 1.103.101.0 Closes Autopilot Post-ESP App Gap](https://www.reddit.com/r/Intune/comments/1uz1xki/autopilot_and_the_60_minute_wait_on_the_required/)** _(Reddit)_: Required Win32 apps now install immediately after ESP completes rather than waiting up to an hour, so admins should confirm pilot devices have updated to this IME version before the next provisioning wave.
+- **[EPM Spawning Spurious Terminal Windows at User Logon](https://techcommunity.microsoft.com/t5/microsoft-intune/microsoft-epm-random-cmd-powershell-openconsole-popups/m-p/4538823#M23617)** _(Blog - Discussions)_: Organizations piloting Endpoint Privilege Management in developer environments are seeing CMD, PowerShell, and OpenConsole windows flash at logon, with VS Code and WSL also affected, making pre-rollout testing on developer hardware essential.
+- **[Pro-to-Enterprise Activation Silently Failing on Some Autopilot Devices](https://www.reddit.com/r/Intune/comments/1uwj3yz/windows_pro_not_upgrading_to_enterprise_via/)** _(Reddit)_: Affected devices report compliant and check in normally while remaining on Windows Pro, so admins should run an OS edition filter on device reports now to catch any units that slipped through unnoticed.
 
 ---
 
@@ -26,48 +26,44 @@ A full packaging and testing suite for Intune Win32 apps, wrapped in a PowerShel
 
 **Landing in your tenant soon**
 
-**[Admin Control for Windows SSO Prompts Ships with July 2026 Update](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/now-available-admin-control-for-sso-prompts-in-windows/ba-p/4534613)** _(Microsoft - Learn)_
-
-The July 2026 monthly security update (KB5101650) for Windows 11 24H2 and 25H2 introduces a new `AutoAcceptSsoPermission` registry policy that silently accepts the "Continue to sign in?" SSO consent prompt on managed devices. This eliminates a known friction point during Autopilot ESP and user-driven enrollment flows, and addresses the European regulatory context that originally introduced the prompt. Admins should validate their Intune remediation or Settings Catalog deployment now and confirm the July CU is in scope for their update rings before the next Autopilot wave.
-
 **[Frontline Teams Personal Device Onboarding Wizard Retires Mid-August 2026](https://mc.merill.net/message/MC1430529)** _(Microsoft - Message Center)_
 
-Microsoft is retiring the web-based Frontline Teams Personal Device Onboarding Wizard between mid- and late August 2026. Existing App Protection Policies, Conditional Access, and MFA controls remain intact, but the guided onboarding path for frontline BYOD workers will disappear. Admins running frontline mobile deployments should audit current onboarding documentation and update helpdesk runbooks to route workers through native Teams, Authenticator, and Intune enrollment flows before the August cutoff.
+The web-based Frontline Teams Personal Device Onboarding Wizard will be retired between mid and late August 2026, removing the guided setup flow that helped frontline workers configure Teams on personal Android and iOS devices. Existing security controls including MFA, App Protection Policies, and Conditional Access are unaffected, but users will fall back to standard Microsoft Teams, Entra, Intune, and Authenticator onboarding flows. Admins managing frontline BYOD deployments should identify any documentation, helpdesk scripts, or user-facing guides that reference the wizard and update them before the retirement window opens.
 
 **What shipped**
 
-**[July 2026 MSRC Patch Tuesday: Three Critical Windows CVEs Requiring Intune Update Ring Validation](https://msrc.microsoft.com/update-guide)** _(Microsoft - MSRC)_
+**[Admin Control for Windows SSO Prompts Now Available via July Security Update](https://techcommunity.microsoft.com/t5/windows-it-pro-blog/now-available-admin-control-for-sso-prompts-in-windows/ba-p/4534613)** _(Blog - Windows IT Pro)_
 
-This month's security update includes CVE-2026-42982 (Windows Secure Kernel Mode Elevation of Privilege), CVE-2026-49164 (Active Directory Domain Services Remote Code Execution), and CVE-2026-54992 (Microsoft Message Queuing Remote Code Execution), all rated Critical. The AD DS RCE and MSMQ RCE vulnerabilities in particular represent high-value lateral movement targets in managed enterprise environments. Confirm the July CU is flowing through your Expedite or ring-0 policies and verify compliance reporting shows uptake within your SLA window.
+The July 2026 monthly security update (KB5101650) for Windows 11 24H2 and 25H2 introduces a new AutoAcceptSsoPermission registry policy that allows admins to silently accept the Windows SSO consent prompt on managed devices. This eliminates the "Continue to sign in?" dialog that interrupts Autopilot provisioning, confuses users on shared devices, and generates inconsistent sign-in state across otherwise identical endpoints. Admins running Autopilot or frontline device refresh projects should deploy the July CU and configure the policy via Settings Catalog or a Remediation script targeting 24H2 and 25H2 devices.
 
-**[Improved On-Demand Sync Now Triggers IME Win32 Workloads Immediately](https://www.reddit.com/r/Intune/comments/1uwxds3/the_improved_on_demand_intune_sync_for_windows/)** _(Reddit - r/Intune)_
+**[July 2026 Patch Tuesday: Three Critical CVEs Affecting Windows 10 Endpoints](https://msrc.microsoft.com/update-guide)** _(Microsoft - MSRC)_
 
-The Intune remote Sync action has been extended to kick off IME Win32 app workloads in addition to the standard MDM policy check-in, meaning a single Sync button press now addresses both policy and app delivery without waiting for the next scheduled poll. Multiple admins report Win32 apps pushing within seconds of a manual sync. Validate the change in your tenant by syncing a test device and checking IME logs for an immediate Win32 workload trigger; note that PowerShell script and Remediations parity is still rolling out.
+Microsoft's July 2026 security update includes three critical vulnerabilities: CVE-2026-42982 (Windows Secure Kernel Mode Elevation of Privilege), CVE-2026-49164 (Active Directory Domain Services Remote Code Execution), and CVE-2026-54992 (Microsoft Message Queuing Remote Code Execution), all affecting Windows 10 1607 and 1809. The AD DS and MSMQ RCE vulnerabilities are particularly significant for any environment with domain controllers or MSMQ-enabled servers reachable from managed endpoints. Admins should validate that July CU deployment rings have progressed past pilot, confirm compliance policy minimum build numbers reflect the patched versions, and prioritize any devices still on 1607 or 1809.
 
-**[Autopilot Post-ESP App Delay Resolved in IME 1.103.101.0](https://www.reddit.com/r/Intune/comments/1uz1xki/autopilot_and_the_60_minute_wait_on_the_required/)** _(Reddit - r/Intune)_
+**[Improved On-Demand Intune Sync Now Triggers IME Win32 Workloads](https://www.reddit.com/r/Intune/comments/1uwxds3/the_improved_on_demand_intune_sync_for_windows/)** _(Reddit - r/Intune)_
 
-IME version 1.103.101.0 introduces an enrollment-completion handover that lets the agent detect when Autopilot ESP has finished and immediately re-trigger the Win32 app workload, eliminating the up-to-60-minute wait that occurred when required apps were still pending after the desktop appeared. This is confirmed by multiple admins and a detailed technical breakdown from Patch My PC. Check your IME version on newly enrolled devices and remove any workaround scripts or user communications telling new hires to "wait an hour" for apps to finish.
+The Intune Sync remote action on Windows devices has been quietly extended to also trigger the Intune Management Extension Win32 app workload, not just the standard MDM policy check-in. Multiple admins report apps pushing immediately after a manual sync that previously required waiting for the hourly IME poll. The Win32 app component is confirmed live; PowerShell scripts and Remediations are expected to follow in the same improvement. Admins troubleshooting stuck Win32 app deployments should test the Sync action before escalating, and update any runbooks that previously advised waiting for the hourly cycle.
+
+**[Autopilot Post-ESP Win32 App Delay Addressed in IME 1.103.101.0](https://www.reddit.com/r/Intune/comments/1uz1xki/autopilot_and_the_60_minute_wait_on_the_required/)** _(Reddit - r/Intune)_
+
+IME version 1.103.101.0 introduces an enrollment-completion handover that lets the agent detect when Autopilot ESP has finished and immediately re-evaluate required Win32 apps, bypassing the standard one-hour polling interval. The fix targets a well-known pain point where devices reached the desktop during provisioning but continued installing required apps silently for up to an hour afterward, creating a confusing first-run experience. Admins should confirm IME has updated to 1.103.101.0 on pilot devices and validate that required app installation completes promptly after the user phase of ESP without manual intervention.
 
 **From the field**
 
 **[EPM Causing Spurious CMD, PowerShell, and OpenConsole Windows at Logon](https://techcommunity.microsoft.com/t5/microsoft-intune/microsoft-epm-random-cmd-powershell-openconsole-popups/m-p/4538823#M23617)** _(Blog - Discussions)_
 
-Admins piloting Endpoint Privilege Management are reporting transient CMD, PowerShell, and OpenConsole windows appearing briefly at logon and disappearing automatically, with developer tooling (VS Code terminals, WSL, Windows Terminal, Copilot terminal actions) also affected on some machines. The behaviour is consistently tied to EPM policy evaluation firing at session start. If you are in an EPM pilot, reproduce in a controlled group before broad rollout and review EPM elevation rule scope to minimize unnecessary process invocations at logon.
+Multiple organizations piloting Endpoint Privilege Management report that CMD, PowerShell, and OpenConsole windows briefly appear and auto-dismiss shortly after user logon, with developers also seeing interference with VS Code terminal integration, Windows Terminal, and WSL. The behavior appears tied to EPM's process elevation evaluation at logon rather than a user-triggered elevation event. Admins evaluating EPM in environments with developer tooling should test on a representative developer device configuration before broad rollout and capture process creation events to identify which EPM rule or default elevation setting is responsible.
 
-**[BitLocker Recovery Key Prompts Affecting ~10% of Dell Desktops After Updates or Power Events](https://www.reddit.com/r/Intune/comments/1uwa02r/anyone_else_deal_with_constant_bitlocker_issues/)** _(Reddit - r/Intune)_
+**[win32-toolkit: Open-Source Packaging and Testing Suite for Intune Win32 Apps](https://www.reddit.com/r/Intune/comments/1uz2tmy/introducing_win32toolkit/)** _(Reddit - r/Intune)_
 
-Multiple admins with fully Entra-joined Autopilot fleets (notably Dell OptiPlex) report that roughly 10% of devices demand a BitLocker recovery key on reboot following cumulative updates or brief power interruptions, with a clean reboot resolving the prompt each time. Community analysis points to BIOS boot order changes, outdated BIOS firmware ahead of the Secure Boot certificate rotation, and possible interactions with the June CU. Audit Dell BIOS versions across your fleet, ensure TPM PCR binding is configured correctly in your BitLocker policy, and confirm recovery keys are escrowed to Entra before the next Patch Tuesday cycle.
+A community-developed PowerShell module called win32-toolkit automates Win32 app packaging from winget or custom installers, scaffolds PSAppDeployToolkit v4 project structures, runs sandbox and Hyper-V based pre-upload testing, and uploads directly to Intune via the Graph API, all from a text-based UI. The project draws strong community interest from admins who currently hand-build PSADT scaffolding for each package. Admins looking to standardize and accelerate their packaging pipeline should review the module and validate it in a non-production tenant before adopting it for regular use.
 
-**[win32-toolkit: Community Packaging and Testing Suite for Intune Win32 Apps](https://www.reddit.com/r/Intune/comments/1uz2tmy/introducing_win32toolkit/)** _(Reddit - r/Intune)_
+**[Windows Pro to Enterprise Subscription Activation Silently Failing on Small Device Subsets](https://www.reddit.com/r/Intune/comments/1uwj3yz/windows_pro_not_upgrading_to_enterprise_via/)** _(Reddit - r/Intune)_
 
-A community-built PowerShell module called win32-toolkit has been released, offering winget-catalog sourcing, custom installer handling, PSAppDeployToolkit v4 scaffolding, Sandbox and Hyper-V testing, and direct Graph API upload to Intune, all wrapped in a text UI. It directly addresses the perennial question of what tooling to use for Win32 packaging in 2026, and received strong community uptake alongside established tools like Patch My PC and PSAppDeployToolkit. Evaluate it in an isolated sandbox tenant before using in production; review the Graph API permissions it requests and confirm they align with your least-privilege app registration standards.
-
-**[Windows Pro-to-Enterprise Subscription Activation Failing on ~2% of Autopilot Devices Despite Valid E5 Licensing](https://www.reddit.com/r/Intune/comments/1uwj3yz/windows_pro_not_upgrading_to_enterprise_via/)** _(Reddit - r/Intune)_
-
-An admin with 1,400 Autopilot devices reports 34 units stuck on Windows Pro despite correct E5 licensing, compliance, and enrollment status, with community consensus pointing to the Windows Store API subscription activation path as the root cause, potentially compounded by secondary Work and School Account registrations or Store-related Conditional Access exclusions. This is a known low-rate failure pattern with multiple community-confirmed root causes rather than a single bug. Run a Intune filter or Graph query to identify devices still reporting Windows Pro SKU, then cross-reference against the Store API connectivity and secondary account status documented in the linked community resources.
+An admin with 1,400 Autopilot-enrolled devices reports 34 units stuck on Windows Pro despite correct E5 licensing, full Intune compliance, and no obvious policy gaps, with secondary Work and School Account conflicts and Windows Store API issues cited by the community as the most likely root causes. The failure is silent: affected devices check in normally and show compliant, making them easy to miss without a targeted compliance report filter. Admins should run a device report filtered on OS edition to surface any Pro devices that should be Enterprise, then cross-reference against the known Store API and secondary account scenarios documented in the community.
 
 ---
 
 Prefer a copy for later? **[PDF archive of this edition](https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-21/intune-weekly.pdf)** (includes the upcoming-changes timeline).
 
-Never miss an edition - **[subscribe to Intune Weekly on LinkedIn](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048)**.
+Never miss an edition: **[subscribe to Intune Weekly on LinkedIn](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048)**.
