@@ -3,37 +3,37 @@
     "date": "2026-07-21",
     "edition_no": 13,
     "date_range": "July 14 - 20, 2026",
-    "headline": "Patch Tuesday critical CVEs, IME sync fixes, and EPM logon popups dominate this week.",
+    "headline": "Patch Tuesday brings three critical CVEs, IME drops the 60-min Autopilot delay, and EPM pilots hit popup bugs",
     "pdf_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-21/intune-weekly.pdf",
     "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-21/linkedin-article.md",
     "radar_items": [
       {
-        "title": "July Patch Tuesday: Three Critical Windows 10 CVEs",
-        "why": "Two remote code execution vulnerabilities in AD DS and MSMQ make this a high-urgency patch cycle for any environment with domain controllers or MSMQ-enabled servers reachable from managed endpoints.",
+        "title": "Patch Tuesday: Three Critical CVEs on Windows 10 1607 and 1809",
+        "why": "All three vulnerabilities include an EoP and two RCEs affecting Windows 10 LTSC builds, so admins should verify this month's cumulative update has landed on every affected device via Intune compliance reports before end of week.",
         "source_label": "Microsoft - MSRC",
         "url": "https://msrc.microsoft.com/update-guide"
       },
       {
-        "title": "Admin SSO Prompt Policy Ships in July Security Update",
-        "why": "The new AutoAcceptSsoPermission policy eliminates the disruptive consent dialog during Autopilot provisioning, and the fix is available now in the July CU for 24H2 and 25H2 devices.",
-        "source_label": "Blog - Windows IT Pro",
-        "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/now-available-admin-control-for-sso-prompts-in-windows/ba-p/4534613"
-      },
-      {
-        "title": "IME 1.103.101.0 Closes Autopilot Post-ESP App Gap",
-        "why": "Required Win32 apps now install immediately after ESP completes rather than waiting up to an hour, so admins should confirm pilot devices have updated to this IME version before the next provisioning wave.",
+        "title": "IME 1.103.101.0 Removes Post-ESP 60-Minute App Delay",
+        "why": "Freshly Autopilot-enrolled devices running this IME version should receive Win32 apps immediately after ESP completes, so verify the IME version on new enrollments and retire any runbook steps that tell technicians to wait an hour.",
         "source_label": "Reddit",
-        "url": "https://www.reddit.com/r/Intune/comments/1uz1xki/autopilot_and_the_60_minute_wait_on_the_required/"
+        "url": "https://patchmypc.com/blog/autopilot-required-apps-no-longer-need-to-wait-60-minutes/"
       },
       {
-        "title": "EPM Spawning Spurious Terminal Windows at User Logon",
-        "why": "Organizations piloting Endpoint Privilege Management in developer environments are seeing CMD, PowerShell, and OpenConsole windows flash at logon, with VS Code and WSL also affected, making pre-rollout testing on developer hardware essential.",
+        "title": "EPM Pilot Spawning Transient CMD and PowerShell Windows at Logon",
+        "why": "Multiple admins have reproduced the issue and Microsoft has not yet confirmed a fix, so any EPM pilot targeting developer workstations should be paused or scoped tightly until diagnostic logs are collected and a support case is open.",
         "source_label": "Blog - Discussions",
         "url": "https://techcommunity.microsoft.com/t5/microsoft-intune/microsoft-epm-random-cmd-powershell-openconsole-popups/m-p/4538823#M23617"
       },
       {
-        "title": "Pro-to-Enterprise Activation Silently Failing on Some Autopilot Devices",
-        "why": "Affected devices report compliant and check in normally while remaining on Windows Pro, so admins should run an OS edition filter on device reports now to catch any units that slipped through unnoticed.",
+        "title": "BitLocker Recovery Loop on Dell Optiplex After Cumulative Updates",
+        "why": "Roughly 10% of affected Autopilot-enrolled Optiplex desktops are hitting the recovery screen after this week's patch cycle, and outdated BIOS combined with a pending Secure Boot certificate refresh are the likely causes admins should check now.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1uwa02r/anyone_else_deal_with_constant_bitlocker_issues/"
+      },
+      {
+        "title": "Windows Pro-to-Enterprise Upgrade Silently Failing on Autopilot Devices",
+        "why": "34 of 1,400 Autopilot devices remained on Windows Pro despite valid M365 E5 licenses, so pull an OS edition report in Intune this week to identify any devices that have not stepped up and investigate Store API connectivity on those machines.",
         "source_label": "Reddit",
         "url": "https://www.reddit.com/r/Intune/comments/1uwj3yz/windows_pro_not_upgrading_to_enterprise_via/"
       }
