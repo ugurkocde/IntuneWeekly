@@ -1,5 +1,135 @@
 [
   {
+    "date": "2026-07-28",
+    "edition_no": 14,
+    "date_range": "July 21 - 27, 2026",
+    "headline": "July Patch Tuesday brings four critical RCEs, a CA change breaks MAM flows, and Apple fixes Platform SSO.",
+    "pdf_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-28/intune-weekly.pdf",
+    "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-07-28/linkedin-article.md",
+    "radar_items": [
+      {
+        "title": "July Patch Tuesday: Four Critical RCEs Affect Managed Windows Fleets",
+        "why": "CVEs covering Windows Secure Kernel Mode EoP, AD DS RCE, MSMQ RCE, and an Edge Copilot RCE on iOS and Android require you to confirm cumulative update ingestion and Edge version 150.0.4078.96 or later across your fleet this week.",
+        "source_label": "Microsoft - MSRC",
+        "url": "https://msrc.microsoft.com/update-guide"
+      },
+      {
+        "title": "CA Enforcement Change Breaks MAM Flows with App Exclusions",
+        "why": "Microsoft's upcoming Conditional Access change evaluates downstream resources instead of excluded client apps, breaking iOS MAM redirect flows, and scoping affected CA policies to Office 365 rather than All Cloud Apps resolves it without weakening enforcement.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1v537lm/mam_and_new_conditional_access_behaviour/"
+      },
+      {
+        "title": "Passkey Auto-Enrollment Override Arrives September 1 for SMS and Voice Users",
+        "why": "Any user enabled for SMS or voice MFA will be automatically enabled for passkeys on September 1 and will begin receiving registration prompts, overriding intentional passkey exclusions unless you update your Authentication Methods Policy before the deadline.",
+        "source_label": "Microsoft - Message Center",
+        "url": "https://www.reddit.com/r/entra/comments/1v7b3so/smsvoice_retirement_and_passkey_registration/"
+      },
+      {
+        "title": "LG and ASUS Drivers Silently Push Bundled Apps via Windows Metadata",
+        "why": "Windows device metadata delivers vendor app installers outside any Intune policy on devices with LG or ASUS hardware connected, and the Device Installation CSP setting blocking automatic app downloads from Windows Update stops this behavior.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1v4c85b/just_a_warning_the_lg_herpes_monitor_app/"
+      },
+      {
+        "title": "Dell Firmware Catalog Lag Exceeds Six Weeks for 5520 Fleet Admins",
+        "why": "A firmware release from early June 2026 remains absent from the Intune Driver Updates catalog after more than six weeks, leaving Dell 5520 devices exposed to known vulnerabilities with no resolution from Dell or Microsoft yet.",
+        "source_label": "Blog - Discussions",
+        "url": "https://techcommunity.microsoft.com/t5/microsoft-intune/dell-firmware-very-slow-to-appear-in-intune-driver-updates/m-p/4539663#M23622"
+      }
+    ],
+    "timeline_items": [
+      {
+        "date": "2026-07-31",
+        "precision": "day",
+        "title": "Plan for Change: Configure Microsoft 365 Apps policy settings in the Microsoft 365 Apps admin center",
+        "url": "https://mc.merill.net/message/MC1330892",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-01",
+        "precision": "month",
+        "title": "Intune Suite - Unattended Remote Help for Windows - Remote Sign-in",
+        "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=499154",
+        "label": "In development",
+        "source": "Roadmap"
+      },
+      {
+        "date": "2026-08-17",
+        "precision": "day",
+        "title": "Upcoming change: Microsoft 365 Apps SAEC and MEC will unify",
+        "url": "https://mc.merill.net/message/MC1274325",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-24",
+        "precision": "day",
+        "title": "Plan for Change: Update to Intune Data Warehouse infrastructure",
+        "url": "https://mc.merill.net/message/MC1188216",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-27",
+        "precision": "day",
+        "title": "Change to taskbar pinning behavior for M365 Copilot and companion apps",
+        "url": "https://mc.merill.net/message/MC1418558",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-30",
+        "precision": "day",
+        "title": "Microsoft Defender XDR: Retirement of in-app OS update notifications in Defender for Endpoint (iOS)",
+        "url": "https://mc.merill.net/message/MC1381122",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-31",
+        "precision": "day",
+        "title": "Reminder: \"Require approved client app\" control in Microsoft Entra Conditional Access will be retired in June 2026",
+        "url": "https://mc.merill.net/message/MC1220751",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-09-01",
+        "precision": "day",
+        "title": "2026 Microsoft 365 Packaging Update",
+        "url": "https://mc.merill.net/message/MC1304290",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-09-20",
+        "precision": "day",
+        "title": "Teams frontline mobile onboarding guide retirement",
+        "url": "https://mc.merill.net/message/MC1430529",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-10-24",
+        "precision": "day",
+        "title": "Plan for Change: Intune moving to support macOS 15 and higher later this year",
+        "url": "https://mc.merill.net/message/MC1403402",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-10-30",
+        "precision": "day",
+        "title": "Microsoft 365 Copilot: Capture voice notes in the Microsoft 365 Copilot mobile app",
+        "url": "https://mc.merill.net/message/MC1437679",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      }
+    ]
+  },
+  {
     "date": "2026-07-21",
     "edition_no": 13,
     "date_range": "July 14 - 20, 2026",
