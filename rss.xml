@@ -6,14 +6,14 @@
     <atom:link href="https://ugurkocde.github.io/IntuneWeekly/rss.xml" rel="self" type="application/rss+xml" />
     <description>A weekly briefing for Microsoft Intune admins. What is landing in your tenant soon, what is on the horizon, what shipped, and what the community is hitting in the field.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 04 Aug 2026 15:05:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 04 Aug 2026 15:07:06 +0000</lastBuildDate>
     <item>
       <title>Edition 15 - July 28 - August 3, 2026</title>
       <link>https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-04/</link>
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-04/</guid>
       <pubDate>Tue, 04 Aug 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[KB5101684 required, DHA failures spike, 26H2 approaches, and MDE Controlled Config enters preview.]]></description>
-      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-04/intune-weekly.pdf" type="application/pdf" length="644373" />
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-04/intune-weekly.pdf" type="application/pdf" length="643995" />
       <content:encoded><![CDATA[<p>KB5101684 required, DHA failures spike, 26H2 approaches, and MDE Controlled Config enters preview.</p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
 <hr />
