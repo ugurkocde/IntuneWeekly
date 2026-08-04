@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-08-04",
+    "edition_no": 15,
+    "date_range": "July 28 - August 3, 2026",
+    "headline": "KB5101684 required, DHA failures spike, 26H2 approaches, and MDE Controlled Config enters preview.",
+    "pdf_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-04/intune-weekly.pdf",
+    "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-04/linkedin-article.md",
+    "radar_items": [
+      {
+        "title": "KB5101684 required to fully remediate IT1431577",
+        "why": "The Intune service-side mitigation alone leaves affected Windows devices partially exposed until KB5101684 is deployed as a cumulative update.",
+        "source_label": "Microsoft - Message Center",
+        "url": "https://mc.merill.net/message/MC1441767"
+      },
+      {
+        "title": "Device Health Attestation failures since July 22",
+        "why": "Windows 11 devices are going non-compliant for BitLocker, Secure Boot, and Code Integrity due to TPM attestation certificate retrieval failures, and a Service Health notification with mitigation guidance is live in the Intune admin center.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1v932f8/compliance_policies_device_health_attestation/"
+      },
+      {
+        "title": "Windows 11 26H2 compatibility validation window open",
+        "why": "26H2 is already in Insider builds and will reach general availability soon, so validating app catalogs and Autopilot profiles against preview builds now prevents last-minute breakage at release.",
+        "source_label": "Blog - Windows IT Pro",
+        "url": "https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-windows-11-version-26h2/ba-p/4529367"
+      },
+      {
+        "title": "MDE Controlled Configuration preview overrides GPO and scripts",
+        "why": "Enabling Controlled Configuration makes Intune and Defender security policies authoritative over Group Policy and PowerShell for AV, ASR, and local admin merge settings, so any environment with overlapping management channels needs a pilot test before broad rollout.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/DefenderATP/comments/1vbniyz/controlled_configuration_for_microsoft_defender/"
+      },
+      {
+        "title": "OneDrive Photos app pushed silently to Windows 11 Enterprise",
+        "why": "Microsoft deployed the beta OneDrive Photos app to Enterprise devices without advance notice, and admins need to check whether it has appeared in their fleet and remove it if security baselines or acceptable-use policy require it.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1van1vt/microsoft_is_rolling_out_onedrive_photos_app_to/"
+      }
+    ],
+    "timeline_items": [
+      {
+        "date": "2026-08-17",
+        "precision": "day",
+        "title": "Upcoming change: Microsoft 365 Apps SAEC and MEC will unify",
+        "url": "https://mc.merill.net/message/MC1274325",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-24",
+        "precision": "day",
+        "title": "Plan for Change: Update to Intune Data Warehouse infrastructure",
+        "url": "https://mc.merill.net/message/MC1188216",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-27",
+        "precision": "day",
+        "title": "Change to taskbar pinning behavior for M365 Copilot and companion apps",
+        "url": "https://mc.merill.net/message/MC1418558",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-30",
+        "precision": "day",
+        "title": "Microsoft Defender XDR: Retirement of in-app OS update notifications in Defender for Endpoint (iOS)",
+        "url": "https://mc.merill.net/message/MC1381122",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-31",
+        "precision": "day",
+        "title": "Reminder: \"Require approved client app\" control in Microsoft Entra Conditional Access will be retired in June 2026",
+        "url": "https://mc.merill.net/message/MC1220751",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-09-01",
+        "precision": "day",
+        "title": "2026 Microsoft 365 Packaging Update",
+        "url": "https://mc.merill.net/message/MC1304290",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-09-20",
+        "precision": "day",
+        "title": "Teams frontline mobile onboarding guide retirement",
+        "url": "https://mc.merill.net/message/MC1430529",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-10-24",
+        "precision": "day",
+        "title": "Plan for Change: Intune moving to support macOS 15 and higher later this year",
+        "url": "https://mc.merill.net/message/MC1403402",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-10-30",
+        "precision": "day",
+        "title": "Microsoft 365 Copilot: Capture voice notes in the Microsoft 365 Copilot mobile app",
+        "url": "https://mc.merill.net/message/MC1437679",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      }
+    ]
+  },
+  {
     "date": "2026-07-28",
     "edition_no": 14,
     "date_range": "July 21 - 27, 2026",
