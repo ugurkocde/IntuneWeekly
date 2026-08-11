@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intune Weekly - Edition 16 - August 4 - 10, 2026</title>
+<meta name="description" content="MemberOf retirement, macOS 27 DLP prep, passwordless MFA changes, and an Autopilot blocker demand attention.">
+<link rel="alternate" type="application/rss+xml" title="Intune Weekly" href="https://ugurkocde.github.io/IntuneWeekly/rss.xml">
+<link rel="icon" href="data:,">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<meta property="og:title" content="Intune Weekly - Edition 16 - August 4 - 10, 2026">
+<meta property="og:description" content="MemberOf retirement, macOS 27 DLP prep, passwordless MFA changes, and an Autopilot blocker demand attention.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/">
+<meta property="og:image" content="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/cover.png">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/cover.png">
+<style>
+:root {
+  --bg: #faf8f5;
+  --ink: #1a1a1a;
+  --navy: #1a2744;
+  --gold: #d9c692;
+  --rule: #cfcac1;
+  --muted: #6b6760;
+  --link: #1a2744;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+body {
+  font-family: 'Libre Baskerville', Georgia, 'Times New Roman', serif;
+  line-height: 1.65;
+  font-size: 16px;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+header.masthead { border-bottom: 2px solid var(--navy); padding-bottom: 14px; margin-bottom: 28px; }
+header.masthead h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 900;
+  font-size: 40px;
+  margin: 0;
+  letter-spacing: -0.5px;
+  color: var(--navy);
+}
+header.masthead .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-weight: 600;
+}
+.ctas { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 32px; }
+.ctas a {
+  display: inline-block;
+  padding: 11px 18px;
+  background: var(--navy);
+  color: var(--bg);
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+}
+.ctas a.secondary { background: transparent; color: var(--navy); border: 1px solid var(--navy); }
+article h1 { display: none; }
+article h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 26px;
+  margin: 36px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--navy);
+  font-weight: 700;
+}
+article h3 { font-size: 18px; margin: 22px 0 8px; font-weight: 700; }
+article a { color: var(--link); }
+article p { margin: 12px 0; }
+article ul { padding-left: 22px; }
+article li { margin-bottom: 8px; }
+article hr { border: none; border-top: 1px solid var(--rule); margin: 36px 0; }
+article strong { color: var(--navy); }
+article em { color: var(--muted); }
+footer.foot {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 13px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, system-ui, sans-serif;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+footer.foot a { color: var(--muted); }
+@media (max-width: 480px) {
+  header.masthead h1 { font-size: 32px; }
+  article h2 { font-size: 22px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <h1>Intune Weekly</h1>
+  <div class="meta">Edition 16 &middot; August 4 - 10, 2026</div>
+</header>
+<div class="ctas">
+  <a href="intune-weekly.pdf">Download PDF</a>
+  <a class="secondary" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Follow on LinkedIn</a>
+</div>
+<article>
+<p>MemberOf retirement, macOS 27 DLP prep, passwordless MFA changes, and an Autopilot blocker demand attention.</p>
+<p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
+<hr />
+<h2>On the radar this week</h2>
+<ul>
+<li><strong><a href="https://mc.merill.net/message/MC1448379">MemberOf rules stop updating November 3</a></strong> <em>(Microsoft - Message Center)</em>: Dynamic groups left on MemberOf will freeze at their last known membership, which can leave Intune assignments, Conditional Access, and licensing stale.</li>
+<li><strong><a href="https://mc.merill.net/message/MC1448378">macOS 27 changes Endpoint DLP behavior</a></strong> <em>(Microsoft - Message Center)</em>: Users can disable Accessibility permission despite MDM, so update the DLP client and watch for extra browser blocks before the September rollout completes.</li>
+<li><strong><a href="https://mc.merill.net/message/MC1450134">Passwordless MFA onboarding gets easier</a></strong> <em>(Microsoft - Message Center)</em>: Passkeys can become the first MFA method, while Windows Hello for Business and macOS Platform SSO will satisfy more challenges without another credential.</li>
+<li><strong><a href="https://www.reddit.com/r/Intune/comments/1vfguwo/autopilot_esp_mandatory_apps_failing_completely/">Managed Installer can stall Autopilot ESP</a></strong> <em>(Reddit)</em>: Broad Managed Installer targeting can block Win32 app downloads during provisioning, including classic Autopilot flows reported by multiple admins.</li>
+<li><strong><a href="https://mc.merill.net/message/RM568931">OneDrive Photos gets admin controls</a></strong> <em>(Microsoft - Roadmap)</em>: An August control governs personal account sign-in, and September adds an independent uninstall path that leaves OneDrive sync intact.</li>
+</ul>
+<hr />
+<h2>In this edition</h2>
+<p><strong>Landing in your tenant soon</strong></p>
+<p><strong><a href="https://mc.merill.net/message/RM568931">OneDrive Photos Gets Admin Controls and a Clean Uninstall Path</a></strong> <em>(Microsoft - Roadmap)</em></p>
+<p>OneDrive is adding a Windows control in August that governs whether users can sign in to the Photos experience with personal Microsoft accounts. A companion September update will let users uninstall OneDrive Photos without removing OneDrive, interrupting file sync, or deleting files. Review the new policy when it appears and decide whether personal account access belongs on managed Windows devices.</p>
+<p><strong><a href="https://mc.merill.net/message/RM568761">OneDrive Changes Its iOS Files Integration This Month</a></strong> <em>(Microsoft - Roadmap)</em></p>
+<p>OneDrive is moving its iOS Files integration to Apple's Replicated File Provider API in August, with clearer upload progress for users. Read-only Shared and Libraries locations will disappear from the Files app as part of the change. Update mobile support guidance and show affected users how to use Add to OneDrive for shared content they still need in Files.</p>
+<p><strong><a href="https://aka.ms/Windows10EnterpriseLTSC2021EOS">Windows 10 Enterprise LTSC 2021 ESU Sales Open September 1</a></strong> <em>(Microsoft - Release Health)</em></p>
+<p>Windows 10 Enterprise LTSC 2021 reaches end of support on January 12, 2027, and Microsoft will begin selling Extended Security Updates on September 1, 2026. Devices left on the release after that January date receive no further security updates without ESU. Inventory LTSC 2021 through Intune now, then choose Windows 11 Enterprise LTSC 2024 migration or budget for the paid extension.</p>
+<p><strong>On the horizon</strong></p>
+<p><strong><a href="https://mc.merill.net/message/MC1450134">Entra Removes Two Passwordless Onboarding Hurdles This Fall</a></strong> <em>(Microsoft - Message Center)</em></p>
+<p>Beginning in October, password-only users can register a passkey as their first MFA method instead of registering SMS or voice first. Windows Hello for Business and macOS Platform SSO will also satisfy supported step-up, Authentication Strength, and sign-in frequency challenges without a separate passkey. Review custom Authentication Strength policies and keep a portable recovery method in the onboarding plan because both platform credentials are device-bound.</p>
+<p><strong><a href="https://mc.merill.net/message/RM566871">Edge Enhanced Security Mode Plus Targets December</a></strong> <em>(Microsoft - Roadmap)</em></p>
+<p>Enhanced Security Mode Plus will add preset and custom restrictions for selected network protocols, compression behavior, hardware-access web APIs, WebGL, and external protocol launches. The controls are optional and admin-configurable, with general availability scheduled for December 2026. Identify business apps that depend on those browser capabilities and plan a pilot before selecting a restrictive preset.</p>
+<p><strong>Action required</strong></p>
+<p><strong><a href="https://mc.merill.net/message/MC1448379">MemberOf Dynamic Rules Stop Updating November 3</a></strong> <em>(Microsoft - Message Center)</em></p>
+<p>Microsoft will retire the MemberOf operator used by dynamic groups, dynamic administrative units, and entitlement management auto-assignment policies. Any configuration left in place after November 3 freezes at its last known membership, which can leave Intune assignments, Conditional Access targeting, licenses, and administrative scope stale. Export every dynamic rule that contains MemberOf, replace it with supported logic or assigned membership, and validate the resulting membership before the deadline.</p>
+<p><strong><a href="https://mc.merill.net/message/MC1448378">macOS 27 Lets Users Disable an Accessibility Permission Endpoint DLP Needs</a></strong> <em>(Microsoft - Message Center)</em></p>
+<p>macOS 27 will let users turn off Accessibility permissions even when MDM deployed them. On affected devices, Endpoint DLP treats Safari, Chrome, and Firefox as unallowed browsers and enforces upload controls regardless of URL, which can create extra blocks and false-positive alerts; Microsoft Edge is unaffected. Validate the MDM plist, upgrade the Endpoint DLP client to 101.26070 or later, and monitor for Accessibility status Off before rollout completes in early September.</p>
+<p><strong><a href="https://mc.merill.net/message/MC1449170">Edge Stops Running unload Handlers by Default in September</a></strong> <em>(Microsoft - Message Center)</em></p>
+<p>Starting in early September, Edge pages will no longer run unload event handlers unless the site explicitly permits them through Permissions Policy. Internal sites and WebView2 apps that use unload to save data, release resources, send telemetry, or end sessions can change behavior. Test business-critical apps by September 6, migrate to visibilitychange or pagehide, and use ForcePermissionPolicyUnloadDefaultEnabled only as a temporary bridge.</p>
+<p><strong>What shipped</strong></p>
+<p><strong><a href="https://learn.microsoft.com/en-us/officeupdates/update-history-microsoft365-apps-by-date">Microsoft 365 Apps Current Channel Moves to Version 2607</a></strong> <em>(Microsoft - Microsoft 365 Apps)</em></p>
+<p>Current Channel moved to Version 2607, Build 20228.20158, on August 4. Monthly Enterprise Channel Version 2604 reaches end of service on August 11, while Version 2606 remains supported through October 13. Check Intune update policies and deployment reports for devices still pinned to the expired Monthly Enterprise build.</p>
+<p><strong>From the field</strong></p>
+<p><strong><a href="https://www.reddit.com/r/Intune/comments/1vfguwo/autopilot_esp_mandatory_apps_failing_completely/">Managed Installer Policy Can Stall Autopilot ESP App Downloads</a></strong> <em>(Reddit - r/Intune)</em></p>
+<p>Multiple admins report that a Managed Installer policy assigned before enrollment can leave Enrollment Status Page apps at 0 of 4 with no payload written to the IME Content Incoming folder. Microsoft documents the conflict for Windows Autopilot device preparation, and the new reports show the same InProgressPendingManagedInstaller pattern during classic Autopilot provisioning. Audit App Control for Business Managed Installer assignments and remove broad All Devices targeting from enrollment rings until the combination is validated.</p>
+<p><strong><a href="https://techcommunity.microsoft.com/t5/microsoft-intune/remotehelp-exe-reports-fileversion-10-4-10008-1000-while-the/m-p/4544708#M23669">Remote Help File Version Does Not Match Its Product Version</a></strong> <em>(Blog - Discussions)</em></p>
+<p>RemoteHelp.exe reports FileVersion 10.4.10008.1000 while the published product version is 5.2.1037.0. File-version detection rules, supersedence logic, and software inventory that expect the 5.x value can return the wrong result. Use product version or another reliable detection method and audit any Remote Help packaging that compares the file version directly.</p>
+<p><strong><a href="https://www.reddit.com/r/Intune/comments/1vg7du2/cname_validation_failures_for_enrollment/">Intune CNAME Validation Is Failing for Some Working Domains</a></strong> <em>(Reddit - r/Intune)</em></p>
+<p>Several admins report that the Intune enrollment CNAME validation page rejects records that previously passed, while enrollment still succeeds in some environments. At least one report includes manual enrollment failure, so the portal result alone cannot distinguish a display problem from broken discovery. Resolve the public record independently and test a real enrollment before deleting or recreating DNS records, then open a service request if discovery also fails.</p>
+<hr />
+<p>Prefer a copy for later? <strong><a href="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/intune-weekly.pdf">PDF archive of this edition</a></strong> (includes the upcoming-changes timeline).</p>
+<p>Never miss an edition: <strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">subscribe to Intune Weekly on LinkedIn</a></strong>.</p>
+</article>
+<footer class="foot">
+  <a href="https://ugurkocde.github.io/IntuneWeekly/">All editions</a>
+  <a href="https://ugurkocde.github.io/IntuneWeekly/rss.xml">RSS feed</a>
+</footer>
+</div>
+</body>
+</html>

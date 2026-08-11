@@ -1,5 +1,119 @@
 [
   {
+    "date": "2026-08-11",
+    "edition_no": 16,
+    "date_range": "August 4 - 10, 2026",
+    "headline": "MemberOf retirement, macOS 27 DLP prep, passwordless MFA changes, and an Autopilot blocker demand attention.",
+    "pdf_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/intune-weekly.pdf",
+    "linkedin_url": "https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/linkedin-article.md",
+    "radar_items": [
+      {
+        "title": "MemberOf rules stop updating November 3",
+        "why": "Dynamic groups left on MemberOf will freeze at their last known membership, which can leave Intune assignments, Conditional Access, and licensing stale.",
+        "source_label": "Microsoft - Message Center",
+        "url": "https://mc.merill.net/message/MC1448379"
+      },
+      {
+        "title": "macOS 27 changes Endpoint DLP behavior",
+        "why": "Users can disable Accessibility permission despite MDM, so update the DLP client and watch for extra browser blocks before the September rollout completes.",
+        "source_label": "Microsoft - Message Center",
+        "url": "https://mc.merill.net/message/MC1448378"
+      },
+      {
+        "title": "Passwordless MFA onboarding gets easier",
+        "why": "Passkeys can become the first MFA method, while Windows Hello for Business and macOS Platform SSO will satisfy more challenges without another credential.",
+        "source_label": "Microsoft - Message Center",
+        "url": "https://mc.merill.net/message/MC1450134"
+      },
+      {
+        "title": "Managed Installer can stall Autopilot ESP",
+        "why": "Broad Managed Installer targeting can block Win32 app downloads during provisioning, including classic Autopilot flows reported by multiple admins.",
+        "source_label": "Reddit",
+        "url": "https://www.reddit.com/r/Intune/comments/1vfguwo/autopilot_esp_mandatory_apps_failing_completely/"
+      },
+      {
+        "title": "OneDrive Photos gets admin controls",
+        "why": "An August control governs personal account sign-in, and September adds an independent uninstall path that leaves OneDrive sync intact.",
+        "source_label": "Microsoft - Roadmap",
+        "url": "https://mc.merill.net/message/RM568931"
+      }
+    ],
+    "timeline_items": [
+      {
+        "date": "2026-08-17",
+        "precision": "day",
+        "title": "Microsoft 365 Apps SAEC and MEC will unify",
+        "url": "https://mc.merill.net/message/MC1274325",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-24",
+        "precision": "day",
+        "title": "Update to Intune Data Warehouse infrastructure",
+        "url": "https://mc.merill.net/message/MC1188216",
+        "label": "Plan for Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-08-30",
+        "precision": "day",
+        "title": "Defender for Endpoint iOS update notifications retire",
+        "url": "https://mc.merill.net/message/MC1381122",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-09-06",
+        "precision": "day",
+        "title": "Edge unload event default changes",
+        "url": "https://mc.merill.net/message/MC1449170",
+        "label": "Action Required",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-09-20",
+        "precision": "day",
+        "title": "Teams frontline mobile onboarding guide retirement",
+        "url": "https://mc.merill.net/message/MC1430529",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-10-01",
+        "precision": "month",
+        "title": "Windows Hello and macOS Platform SSO become standalone MFA factors",
+        "url": "https://mc.merill.net/message/MC1450134",
+        "label": "Rolling Out",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-10-24",
+        "precision": "day",
+        "title": "Intune moves to support macOS 15 and later",
+        "url": "https://mc.merill.net/message/MC1403402",
+        "label": "Breaking Change",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-11-03",
+        "precision": "day",
+        "title": "MemberOf rule operator retirement",
+        "url": "https://mc.merill.net/message/MC1448379",
+        "label": "Action Required",
+        "source": "Message Center"
+      },
+      {
+        "date": "2026-11-07",
+        "precision": "day",
+        "title": "SSPR requires registered authentication methods",
+        "url": "https://mc.merill.net/message/MC1325414",
+        "label": "Action Required",
+        "source": "Message Center"
+      }
+    ]
+  },
+  {
     "date": "2026-08-04",
     "edition_no": 15,
     "date_range": "July 28 - August 3, 2026",
