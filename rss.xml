@@ -6,14 +6,14 @@
     <atom:link href="https://ugurkocde.github.io/IntuneWeekly/rss.xml" rel="self" type="application/rss+xml" />
     <description>A weekly briefing for Microsoft Intune admins. What is landing in your tenant soon, what is on the horizon, what shipped, and what the community is hitting in the field.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 11 Aug 2026 16:08:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 12 Aug 2026 16:42:32 +0000</lastBuildDate>
     <item>
       <title>Edition 16 - August 4 - 10, 2026</title>
       <link>https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/</link>
       <guid isPermaLink="true">https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/</guid>
       <pubDate>Tue, 11 Aug 2026 12:00:00 +0000</pubDate>
       <description><![CDATA[MemberOf retirement, macOS 27 DLP prep, passwordless MFA changes, and an Autopilot blocker demand attention.]]></description>
-      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/intune-weekly.pdf" type="application/pdf" length="613490" />
+      <enclosure url="https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/intune-weekly.pdf" type="application/pdf" length="423332" />
       <content:encoded><![CDATA[<p>MemberOf retirement, macOS 27 DLP prep, passwordless MFA changes, and an Autopilot blocker demand attention.</p>
 <p><strong><a href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7454605096895746048">Subscribe on LinkedIn →</a></strong> to get the next edition every Tuesday</p>
 <hr />
