@@ -2,11 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Intune Weekly</title>
-    <link>https://ugurkocde.github.io/IntuneWeekly/</link>
+    <link>https://newsletter.awesomeintune.com/</link>
     <atom:link href="https://ugurkocde.github.io/IntuneWeekly/rss.xml" rel="self" type="application/rss+xml" />
-    <description>A weekly briefing for Microsoft Intune admins. What is landing in your tenant soon, what is on the horizon, what shipped, and what the community is hitting in the field.</description>
+    <description>Archive of Intune Weekly, a briefing for Microsoft Intune admins. New issues are published in the Awesome Intune Newsletter.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 12 Aug 2026 16:42:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 13:18:00 +0000</lastBuildDate>
+    <item>
+      <title>Intune Weekly has moved to Awesome Intune Newsletter</title>
+      <link>https://newsletter.awesomeintune.com/</link>
+      <guid isPermaLink="false">intune-weekly-feed-move-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 13:18:00 +0000</pubDate>
+      <description><![CDATA[<p>Intune Weekly is now <a href="https://newsletter.awesomeintune.com/">Awesome Intune Newsletter</a>. Add the <a href="https://newsletter.awesomeintune.com/feed.xml">new RSS feed</a> to your reader to receive future issues. Past editions remain available in this archive.</p>]]></description>
+    </item>
     <item>
       <title>Edition 16 - August 4 - 10, 2026</title>
       <link>https://ugurkocde.github.io/IntuneWeekly/editions/2026-08-11/</link>
